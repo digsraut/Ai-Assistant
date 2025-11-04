@@ -1,1 +1,3 @@
 # Ai-Assistant
+
+AI Assistant using Gemini API This project is a simple AI assistant built using the Gemini API. It allows users to ask questions through a web interface, and the AI delivers answers in well-structured paragraphs. The assistant demonstrates how to integrate a modern AI API with a frontend interface using HTML, CSS, and JavaScript.
